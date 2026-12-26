@@ -53,7 +53,7 @@ Words you will meet:
 ## 3. A private copy of this starter
 
 7. In the web browser, signed in to GitHub, open the starter's page:
-   `PUT-THE-TEMPLATE-ADDRESS-HERE`
+   [github.com/jaredbehunin/claude-starter](https://github.com/jaredbehunin/claude-starter)
 8. Above the list of files, click **Use this template**, then **Create a new repository**.
 9. Under **Owner**, choose the person's own account. Type a name, such as `my-work`.
 10. Choose **Private**, so that only they, and people they invite, can see it. Check this one twice.
